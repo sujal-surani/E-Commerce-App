@@ -1,0 +1,80 @@
+.landing-page {
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 80px - 200px);
+    background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.15), transparent 50%),
+        radial-gradient(circle at bottom left, rgba(236, 72, 153, 0.1), transparent 50%);
+}
+
+.landing-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.landing-content {
+    max-width: 800px;
+}
+
+.landing-title {
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -1.5px;
+}
+
+.landing-subtitle {
+    font-size: clamp(1.1rem, 2vw, 1.25rem);
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    margin-inline: auto;
+    line-height: 1.8;
+}
+
+.landing-actions {
+    margin-bottom: 4rem;
+}
+
+.landing-actions .btn-lg {
+    padding: 1rem 3rem;
+    font-size: 1.15rem;
+    border-radius: var(--radius-full);
+}
+
+.landing-features {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    padding-top: 3rem;
+    border-top: 1px solid var(--bg-input);
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.feature-icon {
+    font-size: 2rem;
+    background-color: var(--bg-card);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--bg-input);
+    box-shadow: var(--shadow-sm);
+}
+
+.feature p {
+    font-weight: 500;
+    color: var(--text-secondary);
+}

@@ -1,0 +1,9 @@
+/* No additional App level CSS needed, mostly handled by index.css and component files */
+.loading-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+}

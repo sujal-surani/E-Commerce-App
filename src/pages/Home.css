@@ -1,0 +1,130 @@
+.home-page {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-section {
+    padding: 6rem 0;
+    background: radial-gradient(circle at center, var(--bg-card) 0%, var(--bg-main) 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--bg-input);
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: var(--spacing-md);
+    letter-spacing: -1px;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-xl);
+    max-width: 600px;
+    margin-inline: auto;
+}
+
+.btn-lg {
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+}
+
+.products-section {
+    padding: 5rem var(--spacing-md);
+}
+
+.section-header {
+    margin-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-sm);
+    letter-spacing: -0.5px;
+}
+
+.section-divider {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    border-radius: var(--radius-full);
+}
+
+.home-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+}
+
+.home-category-section {
+    display: flex;
+    flex-direction: column;
+    /* Ensure no overflow gets cut off vertically for shadows/hover effects */
+    padding-bottom: 2rem;
+}
+
+.products-scrollable-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.products-scrollable {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: visible;
+    gap: 2rem;
+    padding: 1rem 0 2rem 0;
+    /* Extra padding for hover lift effects */
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+    /* Scrollbar styling for Webkit */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.products-scrollable::-webkit-scrollbar {
+    display: none;
+    /* WebKit */
+}
+
+.scroll-item {
+    scroll-snap-align: start;
+    min-width: 280px;
+    max-width: 280px;
+    flex: 0 0 auto;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 4rem;
+    background-color: var(--bg-card);
+    border-radius: var(--radius-lg);
+    color: var(--text-secondary);
+}

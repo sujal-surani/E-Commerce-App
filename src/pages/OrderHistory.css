@@ -1,0 +1,238 @@
+/* OrderHistory.css */
+.orders-page {
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.orders-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--bg-input);
+}
+
+/* Empty State */
+.empty-orders {
+    background-color: var(--bg-card);
+    border: 1px solid var(--bg-input);
+    border-radius: var(--radius-lg);
+    padding: 4rem 2rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.eo-icon {
+    width: 80px;
+    height: 80px;
+    background-color: var(--bg-main);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem auto;
+}
+
+.eo-icon svg {
+    color: var(--text-secondary);
+}
+
+.empty-orders h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.empty-orders p {
+    color: var(--text-secondary);
+}
+
+/* Order List */
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.order-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--bg-input);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: box-shadow var(--transition-fast);
+}
+
+.order-card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: rgba(99, 102, 241, 0.3);
+}
+
+.oc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background-color: var(--bg-main);
+    border-bottom: 1px solid var(--bg-input);
+}
+
+.oc-header-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.oc-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #10b981;
+    background-color: rgba(16, 185, 129, 0.1);
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #10b981;
+}
+
+.oc-date {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.oc-id {
+    font-family: monospace;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.oc-body {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.oc-items-preview {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.oc-image-stack {
+    display: flex;
+    align-items: center;
+}
+
+.oc-thumb {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-main);
+    border: 1px solid var(--bg-input);
+    overflow: hidden;
+    margin-right: -15px;
+    /* Stack effect */
+    position: relative;
+    z-index: 1;
+}
+
+.oc-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.oc-thumb-qty {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-size: 0.6rem;
+    padding: 1px 4px;
+    border-radius: 4px;
+}
+
+.oc-thumb:nth-child(1) {
+    z-index: 3;
+}
+
+.oc-thumb:nth-child(2) {
+    z-index: 2;
+}
+
+.oc-thumb:nth-child(3) {
+    z-index: 1;
+}
+
+.oc-thumb-more {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-main);
+    border: 1px solid var(--bg-input);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    z-index: 0;
+}
+
+.oc-item-names p {
+    margin: 0;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.oc-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.25rem;
+}
+
+.oc-total .label {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    letter-spacing: 0.05em;
+}
+
+.oc-total .amount {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.oc-footer {
+    padding: 1rem 1.5rem;
+    border-top: 1px dashed var(--bg-input);
+    display: flex;
+    justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+    .oc-body {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .oc-total {
+        align-items: flex-start;
+        width: 100%;
+        padding-top: 1rem;
+        border-top: 1px dashed var(--bg-input);
+    }
+
+    .oc-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}

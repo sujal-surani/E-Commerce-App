@@ -1,0 +1,228 @@
+/* CheckoutSuccess.css */
+.checkout-success-page {
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+    display: flex;
+    justify-content: center;
+}
+
+.cs-wrapper {
+    max-width: 600px;
+    width: 100%;
+}
+
+.cs-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.cs-icon-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgba(16, 185, 129, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem auto;
+}
+
+.cs-icon-circle svg {
+    color: #10b981;
+}
+
+.cs-subtitle {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+/* Bill Card Styling */
+.cs-bill-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--bg-input);
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Styling to make it look like a physical receipt */
+.cs-bill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: repeating-linear-gradient(45deg,
+            var(--primary-color),
+            var(--primary-color) 10px,
+            var(--secondary-color) 10px,
+            var(--secondary-color) 20px);
+}
+
+.bill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--bg-input);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.bill-header h3 {
+    font-size: 1.5rem;
+    margin: 0;
+    color: var(--text-primary);
+}
+
+.bill-date {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.bill-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.meta-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.meta-label {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+}
+
+.meta-val {
+    font-weight: 500;
+}
+
+.meta-val.highlight {
+    color: var(--primary-color);
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+/* Item Table */
+.bill-items {
+    margin-bottom: 2rem;
+}
+
+.bi-header {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1.5fr 1.5fr;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--bg-input);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+}
+
+.bi-header span:nth-child(2),
+.bi-header span:nth-child(3),
+.bi-header span:nth-child(4) {
+    text-align: right;
+}
+
+.bi-row {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1.5fr 1.5fr;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px dashed var(--bg-input);
+}
+
+.bi-row:last-child {
+    border-bottom: none;
+}
+
+.bi-title {
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-right: 1rem;
+}
+
+.bi-qty,
+.bi-price,
+.bi-amount {
+    text-align: right;
+}
+
+.bi-qty {
+    color: var(--text-secondary);
+}
+
+/* Summary Block */
+.bill-summary {
+    background-color: var(--bg-main);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 2rem;
+}
+
+.bs-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.bs-row:last-child {
+    margin-bottom: 0;
+}
+
+.bs-total {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--bg-input);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.bill-footer {
+    text-align: center;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.cs-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+    .cs-bill-card {
+        padding: 1.5rem;
+    }
+
+    .bi-header,
+    .bi-row {
+        grid-template-columns: 2fr 1fr 1.5fr;
+    }
+
+    .bi-header span:nth-child(3),
+    .bi-row .bi-price {
+        display: none;
+        /* Hide individual price on mobile */
+    }
+
+    .cs-actions {
+        flex-direction: column;
+    }
+}
